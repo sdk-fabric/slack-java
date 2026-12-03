@@ -11,39 +11,39 @@ import com.fasterxml.jackson.annotation.*;
 public class BotProfileIcons {
     @JsonPropertyDescription("URL of the 36x36 px icon.")
     @JsonProperty("image_36")
-    private String image;
+    private String image36;
 
     @JsonPropertyDescription("URL of the 48x48 px icon.")
     @JsonProperty("image_48")
-    private String image;
+    private String image48;
 
     @JsonPropertyDescription("URL of the 72x72 px icon.")
     @JsonProperty("image_72")
-    private String image;
+    private String image72;
 
 
-    public void setImage(String image) {
-        this.image = image;
+    public void setImage36(String image36) {
+        this.image36 = image36;
     }
 
-    public String getImage() {
-        return this.image;
+    public String getImage36() {
+        return this.image36;
     }
 
-    public void setImage(String image) {
-        this.image = image;
+    public void setImage48(String image48) {
+        this.image48 = image48;
     }
 
-    public String getImage() {
-        return this.image;
+    public String getImage48() {
+        return this.image48;
     }
 
-    public void setImage(String image) {
-        this.image = image;
+    public void setImage72(String image72) {
+        this.image72 = image72;
     }
 
-    public String getImage() {
-        return this.image;
+    public String getImage72() {
+        return this.image72;
     }
 }
 

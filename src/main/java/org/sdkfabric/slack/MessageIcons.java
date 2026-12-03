@@ -15,7 +15,7 @@ public class MessageIcons {
 
     @JsonPropertyDescription("URL of the image used as the message icon.")
     @JsonProperty("image_64")
-    private String image;
+    private String image64;
 
 
     public void setEmoji(String emoji) {
@@ -26,12 +26,12 @@ public class MessageIcons {
         return this.emoji;
     }
 
-    public void setImage(String image) {
-        this.image = image;
+    public void setImage64(String image64) {
+        this.image64 = image64;
     }
 
-    public String getImage() {
-        return this.image;
+    public String getImage64() {
+        return this.image64;
     }
 }
 
